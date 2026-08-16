@@ -1,67 +1,92 @@
 # Customer-Churn-Prediction
 Customer Churn Prediction using machine learning to identify customers likely to leave. The project covers data preprocessing, exploratory data analysis, feature engineering, model building, and evaluation using classification metrics. Built with Python, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
 
-## 📌 Project Overview
+📌 Project Overview
 
-This project focuses on predicting customer churn using machine learning techniques. The goal is to identify customers who are likely to leave a service and help businesses take proactive customer-retention measures.
+This project is a Customer Churn Prediction application that uses machine learning to predict whether a customer is likely to leave a service.
 
-## 🎯 Objectives
+A Gradient Boosting Classifier is used to make predictions based on customer information. The trained model is saved as a .pkl file and integrated into a Python application.
 
-* Analyze customer data and identify churn patterns.
-* Perform data cleaning and preprocessing.
-* Conduct Exploratory Data Analysis (EDA).
-* Select and engineer relevant features.
-* Build machine learning classification models.
-* Evaluate model performance using suitable metrics.
-* Identify important factors influencing customer churn.
+🎯 Objective
 
-## 🛠️ Technologies Used
+The main objective of this project is to:
 
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Scikit-learn
-* Jupyter Notebook
-
-## 🔍 Project Workflow
-
-1. Data Collection
-2. Data Cleaning
-3. Exploratory Data Analysis
-4. Feature Engineering
-5. Data Preprocessing
-6. Model Training
-7. Model Evaluation
-8. Churn Prediction
-
-## 📊 Model Evaluation
-
-The models are evaluated using:
-
-* Accuracy
-* Precision
-* Recall
-* F1-Score
-* ROC-AUC
-
-## 📁 Project Structure
-
-```text
+Predict customer churn using machine learning.
+Identify customers who are likely to leave.
+Use customer-related features to generate predictions.
+Provide a simple application for making churn predictions.
+🛠️ Technologies Used
+Python
+Pandas
+NumPy
+Scikit-learn
+Gradient Boosting Classifier
+Pickle
+Streamlit / Python App
+📂 Project Structure
 Customer-Churn-Prediction/
 │
-├── data/
-├── notebooks/
-├── src/
-├── README.md
-└── requirements.txt
-```
+├── app.py                    # Application for customer churn prediction
+├── Churn_Modelling.csv       # Customer dataset
+├── final_gb_classifier.pkl   # Trained Gradient Boosting model
+└── README.md                 # Project documentation
+📊 Dataset
 
-## 🚀 Outcome
+The project uses Churn_Modelling.csv, which contains customer information used for predicting churn.
 
-The project provides a machine learning-based approach to identify customers at high risk of churn, helping businesses understand customer behavior and improve retention strategies.
+The dataset includes customer-related attributes such as:
 
-## 👤 Author
+Credit Score
+Geography
+Gender
+Age
+Tenure
+Balance
+Number of Products
+Credit Card Status
+Active Membership Status
+Estimated Salary
+Churn status
+🤖 Machine Learning Model
 
-**Your Name**
+The project uses a Gradient Boosting Classifier for customer churn prediction.
+
+The trained model is stored in:
+
+final_gb_classifier.pkl
+
+The application loads this trained model and uses it to generate predictions for new customer information.
+
+🚀 How to Run the Project
+1. Clone the repository
+git clone https://github.com/Manini-Dhakare/Customer-Churn-Prediction.git
+2. Navigate to the project directory
+cd Customer-Churn-Prediction
+3. Install required libraries
+pip install pandas numpy scikit-learn streamlit
+4. Run the application
+
+If app.py is a Streamlit application:
+
+streamlit run app.py
+
+If it is a normal Python application:
+
+python app.py
+🔮 Prediction
+
+The application takes customer information as input and predicts whether the customer is likely to churn.
+
+Prediction:
+
+1 → Customer is likely to churn
+0 → Customer is likely to stay
+📈 Future Improvements
+Improve model accuracy through hyperparameter tuning.
+Compare multiple machine learning algorithms.
+Add data visualizations to the application.
+Deploy the application online.
+Add model performance metrics to the interface.
+👩‍💻 Author
+
+Manini Dhakare
